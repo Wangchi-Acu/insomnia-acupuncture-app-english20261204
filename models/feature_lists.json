@@ -1,0 +1,58 @@
+{
+  "y_cls": [
+    "OCC",
+    "EDU",
+    "SS37",
+    "MAE_3",
+    "Porta's Index",
+    "C1d",
+    "DI8",
+    "MPE_4",
+    "BSAS",
+    "pNN50 (%)",
+    "BubbleEntropy",
+    "SF6",
+    "InfoEntropy",
+    "HFnu",
+    "SS15"
+  ],
+  "y_bin1": [
+    "BSAS*DI3",
+    "PG*AttentionEntropy",
+    "SF1*DUR",
+    "SF2*SS33",
+    "BISI*BPSQI_ge14"
+  ],
+  "y_bin2": [
+    "EDU*SS29",
+    "SEX*DistributionEntropy",
+    "SF1*SS35",
+    "SF1*PC",
+    "DI7*SS1",
+    "AGE*BISI",
+    "HF(%)*MSE_4",
+    "PC*VLF(%)",
+    "LFnu*HFnu",
+    "DUR*SS2",
+    "Porta's Index*DistributionEntropy",
+    "EDU*DI7",
+    "SS29*pNN50 (%)",
+    "SD1d*MSE_5",
+    "BISI*DUR",
+    "HFnu*MSE_5",
+    "DI13*PD",
+    "InfoEntropy*MSE_3",
+    "LF(%)*MSE_5",
+    "SDNN*MSE_4"
+  ],
+  "y_bin3": [
+    "SF6*SS1",
+    "EDU*SS12",
+    "SS12*PermutationEntropy",
+    "SF1*SS13",
+    "Porta's Index*MPE_1",
+    "PE*C1d",
+    "PE*MPE_3",
+    "BISI*SF1"
+  ]
+}

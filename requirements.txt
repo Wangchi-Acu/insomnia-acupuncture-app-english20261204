@@ -1,0 +1,12 @@
+# Exact direct runtime dependencies, validated with CPython 3.12 and 3.13.
+# Keep this as the only dependency manifest for Streamlit Community Cloud.
+streamlit==1.68.0
+pandas==2.3.3
+numpy==2.5.5
+scikit-learn==1.7.2
+scipy==1.18.1
+joblib==1.6.0
+PyYAML==6.0.4
+openpyxl==3.1.5
+shap==0.50.0
+matplotlib==3.11.2

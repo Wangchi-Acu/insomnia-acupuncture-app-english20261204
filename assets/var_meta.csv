@@ -1,0 +1,60 @@
+﻿name,group,label,min,max,default,is_int,is_cat,options,option_labels
+AGE,Demographics,Age (years),20.0,75.0,42.0,True,False,,
+SEX,Demographics,Sex,1.0,2.0,2.0,True,True,1|2,1=Male|2=Female
+EDU,Demographics,Educational attainment,0.0,9.0,3.0,True,True,0|1|2|3|4|5|9,0=Primary|1=Junior high|2=High school|3=College|4=Master|5=Doctorate|9=Unknown
+MAR,Demographics,Marital status,0.0,2.0,1.0,True,True,0|1|2,0=Unmarried|1=Married|2=Divorced or widowed
+OCC,Demographics,Occupational status,0.0,7.0,5.0,True,True,0|1|2|3|4|5|6|7,0=Civil servant|1=Professional|2=Healthcare|3=Student|4=Self-employed|5=Freelance|6=Other|7=Jobless
+BISI,Clinical Scales & Disease Duration,Baseline ISI total score,3.0,28.0,15.0,True,False,,
+BPSQI,Clinical Scales & Disease Duration,Baseline PSQI total score,7.0,21.0,13.0,True,False,,
+BSAS,Clinical Scales & Disease Duration,Baseline SAS score,21.0,59.0,38.5,False,False,,
+BSDS,Clinical Scales & Disease Duration,Baseline SDS score,21.0,66.0,39.0,True,False,,
+DUR,Clinical Scales & Disease Duration,Disease duration (months),3.0,500.0,18.0,True,False,,
+SF1,Chief Complaint Items (SF),SF1 Difficulty initiating sleep,0.0,1.0,1.0,True,False,,
+SF2,Chief Complaint Items (SF),SF2 Difficulty maintaining sleep,0.0,1.0,0.0,True,False,,
+SF3,Chief Complaint Items (SF),SF3 Poor sleep quality / light sleep,0.0,1.0,1.0,True,False,,
+SF6,Chief Complaint Items (SF),SF6 Frequent dreaming,0.0,1.0,0.0,True,False,,
+DI7,Comorbidity History Items (DI),DI7 Gastritis,0.0,1.0,0.0,True,False,,
+DI8,Comorbidity History Items (DI),DI8 Menopausal status,0.0,1.0,0.0,True,False,,
+SS1,Accompanying Symptom Items (SS),SS1 Fatigue,0.0,1.0,1.0,True,False,,
+SS2,Accompanying Symptom Items (SS),SS2 Forgetfulness,0.0,1.0,1.0,True,False,,
+SS12,Accompanying Symptom Items (SS),SS12 Depression with frequent sighing,0.0,1.0,0.0,True,False,,
+SS15,Accompanying Symptom Items (SS),SS15 Dark complexion,0.0,1.0,0.0,True,False,,
+SS16,Accompanying Symptom Items (SS),SS16 Dizziness,0.0,1.0,0.0,True,False,,
+SS20,Accompanying Symptom Items (SS),SS20 Halitosis,0.0,1.0,0.0,True,False,,
+SS28,Accompanying Symptom Items (SS),SS28 Chest tightness,0.0,1.0,0.0,True,False,,
+SS37,Accompanying Symptom Items (SS),SS37 Menopause,0.0,1.0,0.0,True,False,,
+PA,PSQI Component Scores (PA–PG),PA Subjective sleep quality,1.0,3.0,2.0,True,False,,
+PC,PSQI Component Scores (PA–PG),PC Sleep duration,0.0,3.0,1.0,True,False,,
+PE,PSQI Component Scores (PA–PG),PE Sleep disturbance,0.0,3.0,2.0,True,False,,
+PG,PSQI Component Scores (PA–PG),PG Daytime dysfunction,0.0,3.0,3.0,True,False,,
+BubbleEntropy,HRV & Entropy Measures,Bubble entropy,0.09,2.35,1.1150000000000002,False,False,,
+C1d,HRV & Entropy Measures,C1d,0.24,1.43,0.8,False,False,,
+DistributionEntropy,HRV & Entropy Measures,Distribution entropy,0.97,1.58,1.41,False,False,,
+HFnu,HRV & Entropy Measures,HFnu (normalized HF power),15.47,93.72,59.055,False,False,,
+InfoEntropy,HRV & Entropy Measures,Information entropy,0.15,1.17,0.42,False,False,,
+MAE_1,HRV & Entropy Measures,Multiscale attention entropy MAE_1,0.21,1.84,1.1150000000000002,False,False,,
+MAE_3,HRV & Entropy Measures,Multiscale attention entropy MAE_3,0.12,1.8,1.17,False,False,,
+MPE_1,HRV & Entropy Measures,Multiscale permutation entropy MPE_1,2.26,2.58,2.51,False,False,,
+MPE_4,HRV & Entropy Measures,Multiscale permutation entropy MPE_4,2.29,2.58,2.49,False,False,,
+Porta's Index,HRV & Entropy Measures,Porta's Index,37.83,57.78,49.31,False,False,,
+ULF(%),HRV & Entropy Measures,ULF power (%),0.21,38.95,8.825,False,False,,
+VLF(%),HRV & Entropy Measures,VLF power (%),4.14,68.6,36.34,False,False,,
+pNN50 (%),HRV & Entropy Measures,pNN50 (%),0.25,87.49,18.54,False,False,,
+AttentionEntropy,HRV & Entropy Measures,Attention entropy,0.0,10.0,0.31,False,False,,
+DI13,Comorbidity History Items (DI),DI13 Comorbidity history item,0.0,1.0,0.0,True,True,0|1,0=No|1=Yes
+DI3,Comorbidity History Items (DI),DI3 Comorbidity history item,0.0,1.0,0.0,True,True,0|1,0=No|1=Yes
+HF(%),HRV & Entropy Measures,HF power (%),0.0,100.0,30.295,False,False,,
+LF(%),HRV & Entropy Measures,LF power (%),0.0,100.0,20.52,False,False,,
+LFnu,HRV & Entropy Measures,LFnu (normalized LF power),0.0,100.0,37.995000000000005,False,False,,
+MPE_3,HRV & Entropy Measures,MPE_3,0.0,10.0,2.51,False,False,,
+MSE_3,HRV & Entropy Measures,Multiscale entropy MSE_3,0.0,10.0,0.89,False,False,,
+MSE_4,HRV & Entropy Measures,Multiscale entropy MSE_4,0.0,10.0,0.895,False,False,,
+MSE_5,HRV & Entropy Measures,Multiscale entropy MSE_5,0.0,10.0,1.0,False,False,,
+PD,PSQI Component Scores (PA–PG),PD Sleep efficiency,0.0,3.0,2.0,True,False,,
+PermutationEntropy,HRV & Entropy Measures,Permutation entropy,0.0,10.0,0.97,False,False,,
+SD1d,HRV & Entropy Measures,SD1d,0.0,100.0,56.9,False,False,,
+SDNN,HRV & Entropy Measures,SDNN (standard deviation of RR intervals),0.0,100.0,98.44,False,False,,
+SS13,Accompanying Symptom Items (SS),SS13 Accompanying symptom item,0.0,1.0,0.0,True,True,0|1,0=No|1=Yes
+SS29,Accompanying Symptom Items (SS),SS29 Accompanying symptom item,0.0,1.0,0.0,True,True,0|1,0=No|1=Yes
+SS33,Accompanying Symptom Items (SS),SS33 Accompanying symptom item,0.0,1.0,0.0,True,True,0|1,0=No|1=Yes
+SS35,Accompanying Symptom Items (SS),SS35 Accompanying symptom item,0.0,1.0,0.0,True,True,0|1,0=No|1=Yes

@@ -1,0 +1,110 @@
+{
+  "status": "PASS",
+  "version": "v2.4-english-sci-static-diagrams-20261204",
+  "browser": "Chromium via Playwright",
+  "python": "3.12",
+  "url": "http://127.0.0.1:8514",
+  "scheme_results": {
+    "scheme_1": {
+      "image": {
+        "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAA80AAAfQCAYAAAD4sb",
+        "naturalWidth": 973,
+        "naturalHeight": 2000,
+        "clientWidth": 332,
+        "clientHeight": 683,
+        "alt": "Scheme 1 (Governor Vessel & Wei-Qi Regulation) acupoint localization diagram"
+      },
+      "aspect_ratio_preserved": true,
+      "animated_gif_count": 0,
+      "running_web_animations": 0,
+      "screenshot": "tests/reports/screenshots/scheme_1_1440x900.png",
+      "horizontal_page_overflow": false
+    },
+    "scheme_2": {
+      "image": {
+        "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABPYAAAfQCAYAAABBmd",
+        "naturalWidth": 1270,
+        "naturalHeight": 2000,
+        "clientWidth": 332,
+        "clientHeight": 523,
+        "alt": "Scheme 2 (Governor Vessel & Zang-Organ Regulation) acupoint localization diagram"
+      },
+      "aspect_ratio_preserved": true,
+      "animated_gif_count": 0,
+      "running_web_animations": 0,
+      "screenshot": "tests/reports/screenshots/scheme_2_1440x900.png",
+      "horizontal_page_overflow": false
+    },
+    "scheme_3": {
+      "image": {
+        "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABRkAAAfQCAYAAABG/l",
+        "naturalWidth": 1305,
+        "naturalHeight": 2000,
+        "clientWidth": 332,
+        "clientHeight": 509,
+        "alt": "Scheme 3 (Governor Vessel & Heart Nourishment) acupoint localization diagram"
+      },
+      "aspect_ratio_preserved": true,
+      "animated_gif_count": 0,
+      "running_web_animations": 0,
+      "screenshot": "tests/reports/screenshots/scheme_3_1440x900.png",
+      "horizontal_page_overflow": false,
+      "fixture_regression": {
+        "case": "case2",
+        "recommendation": 3,
+        "response_display": "85.5%"
+      },
+      "example_1_regression": {
+        "recommendation": 3,
+        "confidence_display": "42.4%",
+        "response_display": "87.0%"
+      }
+    },
+    "desktop_1920x1080": {
+      "panel_heights": [
+        770,
+        770
+      ],
+      "screenshot": "tests/reports/screenshots/single_patient_1920x1080.png"
+    },
+    "batch": {
+      "status": "PASS",
+      "rows": 1,
+      "raw_columns": 59,
+      "screenshot": "tests/reports/screenshots/batch_1440x900.png"
+    },
+    "visible_chinese_characters": 0
+  },
+  "console_errors": [],
+  "http_errors": [],
+  "automated_regression": {
+    "test_consistency.py": "PASS",
+    "test_latest_models.py": "PASS",
+    "test_shap_explanation.py": "PASS",
+    "test_example_loading.py": "PASS",
+    "test_static_acupoint_assets.py": "PASS"
+  },
+  "notes": [
+    "All three schemes were triggered through the real 59-field form and finalized inference pipeline.",
+    "Each displayed figure is a static data:image/png with the expected web-optimized dimensions and preserved aspect ratio.",
+    "No animated GIF image or running Web Animation was present during validation.",
+    "Model, inference, anonymized example, SHAP background, and dependency files are byte-identical to v2.3."
+  ],
+  "visual_inspection": {
+    "status": "PASS",
+    "reviewed_screenshots": [
+      "tests/reports/screenshots/single_patient_top_1440x900.png",
+      "tests/reports/screenshots/scheme_1_1440x900.png",
+      "tests/reports/screenshots/scheme_2_1440x900.png",
+      "tests/reports/screenshots/scheme_3_1440x900.png",
+      "tests/reports/screenshots/single_patient_1920x1080.png"
+    ],
+    "checks": [
+      "All three uploaded figures are fully visible with their original aspect ratios and legible labels.",
+      "Scheme 2 correctly displays the posterior Back-Shu figure.",
+      "Result header, protocol, metrics, patient SHAP, and acupoint figure do not overlap.",
+      "The result panel scrolls naturally for the complete tall Scheme 1 figure and anatomical descriptions.",
+      "No horizontal page overflow was observed."
+    ]
+  }
+}

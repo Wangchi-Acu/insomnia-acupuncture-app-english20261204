@@ -1,0 +1,46 @@
+{
+  "schema_version": "acupuncture-app-model-manifest-v1",
+  "layer1": {
+    "target": "y_cls",
+    "algorithm": "RBF SVM",
+    "n_features": 15,
+    "recommendation": "uncalibrated_argmax",
+    "source_file": "SVM(1).joblib",
+    "sha256": "8310da1e2d697a614005585fa62dd24e1172d9fca90ebeff8ffbb90a01a7fe06"
+  },
+  "layer2": [
+    {
+      "target": "y_bin1",
+      "algorithm": "AdaBoost",
+      "n_features": 5,
+      "calibration": "identity",
+      "threshold": 0.6296316824174069,
+      "candidate_id": "AdaBoost__n05",
+      "selection_run_fingerprint": "ed18fbd4fe2d0bab64ad79a3280bfb49cd2c7ed0bf045a217fc0bf8bfb956b1f",
+      "source_file": "final_model.pkl",
+      "sha256": "821c577be8b6533c21ee6b311b3246ccdb52f293b14559386dd97d98b02a6cb0"
+    },
+    {
+      "target": "y_bin2",
+      "algorithm": "ExtraTrees",
+      "n_features": 20,
+      "calibration": "identity",
+      "threshold": 0.6333333333333333,
+      "candidate_id": "ExtraTrees__n20",
+      "selection_run_fingerprint": "64b87d3431f82e749ab23acf5c950ab4f203640058a51b8fbfc48d40ec8e7acc",
+      "source_file": "final_model(1).pkl",
+      "sha256": "fe7fe9bb07f3c4e7ad6366b1d8aa12ff932d093ddcf037d3348d8e35feef2086"
+    },
+    {
+      "target": "y_bin3",
+      "algorithm": "ExtraTrees",
+      "n_features": 8,
+      "calibration": "sigmoid",
+      "threshold": 0.7701449648007492,
+      "candidate_id": "ExtraTrees__n08",
+      "selection_run_fingerprint": "4b118b2192243538a96184f4e59aa0e72cd5653bedf1d16d9805f802a56f3ff8",
+      "source_file": "final_model(2).pkl",
+      "sha256": "e7ce2b9b207a414b233a184fc0534846b0b013c59ee8982c955b67bd3cb98a1e"
+    }
+  ]
+}

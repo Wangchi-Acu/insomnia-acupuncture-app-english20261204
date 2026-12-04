@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "tolerance": 1e-12,
+  "n_single": 1,
+  "n_batch": 1,
+  "targets": {
+    "y_bin1": {
+      "algorithm": "AdaBoost",
+      "n_features": 5,
+      "calibration": "identity",
+      "threshold": 0.6296316824174069,
+      "single_batch_direct_match": true,
+      "probabilities": [
+        0.5380360181614999
+      ]
+    },
+    "y_bin2": {
+      "algorithm": "ExtraTrees",
+      "n_features": 20,
+      "calibration": "identity",
+      "threshold": 0.6333333333333333,
+      "single_batch_direct_match": true,
+      "probabilities": [
+        0.485
+      ]
+    },
+    "y_bin3": {
+      "algorithm": "ExtraTrees",
+      "n_features": 8,
+      "calibration": "sigmoid",
+      "threshold": 0.7701449648007492,
+      "single_batch_direct_match": true,
+      "probabilities": [
+        0.869780361016361
+      ]
+    }
+  },
+  "layer1": {
+    "recommendations": [
+      3
+    ],
+    "top_two_score_margins": [
+      0.1084886046461202
+    ],
+    "recommended_confidences": [
+      0.42400687115613095
+    ],
+    "recommended_effect_probabilities": [
+      0.869780361016361
+    ],
+    "rule": "uncalibrated_argmax",
+    "algorithm": "RBF SVM",
+    "n_features": 15
+  },
+  "missing_input_imputation": "PASS（缺列及NaN均由各DesignBuilder处理）"
+}

@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "tolerance": 1e-08,
+  "targets": {
+    "y_bin1": {
+      "method": "ExactExplainer · 50 formal development background samples",
+      "n_features": 5,
+      "base_value": 0.5648785927997636,
+      "raw_output": 0.5380360181614999,
+      "additive_output": 0.5380360181614999,
+      "additivity_error": 0.0
+    },
+    "y_bin2": {
+      "method": "TreeExplainer · pre-calibration positive-class output",
+      "n_features": 20,
+      "base_value": 0.5000000000000048,
+      "raw_output": 0.485,
+      "additive_output": 0.48500000000000426,
+      "additivity_error": 4.274358644806853e-15
+    },
+    "y_bin3": {
+      "method": "TreeExplainer · pre-calibration positive-class output",
+      "n_features": 8,
+      "base_value": 0.5000000000000048,
+      "raw_output": 1.0,
+      "additive_output": 1.0000000000000044,
+      "additivity_error": 4.440892098500626e-15
+    }
+  },
+  "recommended_example": {
+    "recommend": 3,
+    "target": "y_bin3",
+    "method": "TreeExplainer · pre-calibration positive-class output",
+    "raw_output": 1.0,
+    "additivity_error": 4.440892098500626e-15
+  }
+}

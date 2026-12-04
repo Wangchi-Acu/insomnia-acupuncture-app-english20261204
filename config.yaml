@@ -1,0 +1,96 @@
+app:
+  title: "Two-Layer Intelligent Acupuncture Recommendation for Insomnia"
+  version: "v2.4-english-sci-static-diagrams-20261204"
+  disclaimer: "For research use only. This system does not provide clinical diagnoses or treatment recommendations. Predicted probabilities are intended for risk stratification and confidence assessment, not absolute risk estimates. Acupoint diagrams are for reference only; point selection and needling must be performed by a licensed acupuncturist."
+
+# Scheme keys match the class encoding (y_cls: 1/2/3; y_binK corresponds to scheme K).
+schemes:
+  "1": "Scheme 1 (Governor Vessel & Wei-Qi Regulation)"
+  "2": "Scheme 2 (Governor Vessel & Zang-Organ Regulation)"
+  "3": "Scheme 3 (Governor Vessel & Heart Nourishment)"
+
+electroacupuncture_protocol:
+  duration: "30 min"
+  frequency: "2 Hz"
+  intensity: "Adjusted to patient tolerance"
+
+# User-supplied high-resolution anatomical diagrams, downsampled only for web delivery.
+# Static PNG only: the previous animated GIF figures are intentionally not bundled.
+acupoint_images:
+  "1": "assets/acupoint/scheme_1_wei_qi.png"
+  "2": "assets/acupoint/scheme_2_zang_organ.png"
+  "3": "assets/acupoint/scheme_3_heart.png"
+
+# Standardized surface-anatomy descriptions. Cun denotes proportional bone-cun.
+# Scheme 2 shows bilateral Back-Shu points on a posterior anatomical view.
+acupoint_details:
+  "1":
+    - name: "Baihui"
+      code: "GV20"
+      location: "On the anterior median line, 5 cun superior to the midpoint of the anterior hairline; at the midpoint of the line connecting both auricular apices."
+    - name: "Yintang"
+      code: "EX-HN3"
+      location: "On the anterior median line of the face, at the midpoint between the medial ends of both eyebrows."
+    - name: "Zhaohai"
+      code: "KI6 · bilateral"
+      location: "In the ankle region, inferior to the prominence of the medial malleolus, in the depression along its inferior border."
+    - name: "Shenmai"
+      code: "BL62 · bilateral"
+      location: "Directly inferior to the prominence of the lateral malleolus, in the depression between its inferior border and the calcaneus."
+  "2":
+    - name: "Baihui"
+      code: "GV20"
+      location: "On the anterior median line, 5 cun superior to the midpoint of the anterior hairline; at the midpoint of the line connecting both auricular apices."
+    - name: "Yintang"
+      code: "EX-HN3"
+      location: "On the anterior median line of the face, at the midpoint between the medial ends of both eyebrows."
+    - name: "Feishu"
+      code: "BL13 · bilateral"
+      location: "On the back, 1.5 cun lateral to the posterior median line, level with the inferior border of the T3 spinous process."
+    - name: "Xinshu"
+      code: "BL15 · bilateral"
+      location: "On the back, 1.5 cun lateral to the posterior median line, level with the inferior border of the T5 spinous process."
+    - name: "Ganshu"
+      code: "BL18 · bilateral"
+      location: "On the back, 1.5 cun lateral to the posterior median line, level with the inferior border of the T9 spinous process."
+    - name: "Pishu"
+      code: "BL20 · bilateral"
+      location: "On the back, 1.5 cun lateral to the posterior median line, level with the inferior border of the T11 spinous process."
+    - name: "Shenshu"
+      code: "BL23 · bilateral"
+      location: "On the back, 1.5 cun lateral to the posterior median line, level with the inferior border of the L2 spinous process."
+  "3":
+    - name: "Baihui"
+      code: "GV20"
+      location: "On the anterior median line, 5 cun superior to the midpoint of the anterior hairline; at the midpoint of the line connecting both auricular apices."
+    - name: "Yintang"
+      code: "EX-HN3"
+      location: "On the anterior median line of the face, at the midpoint between the medial ends of both eyebrows."
+    - name: "Shenmen"
+      code: "HT7 · bilateral"
+      location: "At the ulnar end of the distal palmar wrist crease, on the radial border of the flexor carpi ulnaris tendon."
+    - name: "Sanyinjiao"
+      code: "SP6 · bilateral"
+      location: "On the medial lower leg, 3 cun superior to the prominence of the medial malleolus, posterior to the medial border of the tibia."
+    - name: "Zhaohai"
+      code: "KI6 · bilateral"
+      location: "In the ankle region, inferior to the prominence of the medial malleolus, in the depression along its inferior border."
+
+models_dir: "models"
+assets_dir: "assets"
+
+# Model files and JSON audits within models/ must come from the same finalized training assets.
+layer1:
+  pkl: "layer1_multiclass.pkl"
+  calibrator: "layer1_calibrator.pkl"
+  target: "y_cls"
+layer2:
+  - target: "y_bin1"
+    scheme: "1"
+    pkl: "layer2_y_bin1.pkl"
+  - target: "y_bin2"
+    scheme: "2"
+    pkl: "layer2_y_bin2.pkl"
+  - target: "y_bin3"
+    scheme: "3"
+    pkl: "layer2_y_bin3.pkl"
